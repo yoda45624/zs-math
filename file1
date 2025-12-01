@@ -1,0 +1,2 @@
+gh codespace list
+gh codespace ports forward <local-port>:<codespace-port> -c <codespace-name>
